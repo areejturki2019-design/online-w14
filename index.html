@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شواهد التعليم عن بعد في النطاق السابع - الاسبوع ١٤</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
+
+  :root {
+    --primary: #0f4c5c;
+    --primary-light: #1b6b7d;
+    --accent: #d97706;
+    --drive-bg: #eef7fa;
+    --drive-border: #bae0ec;
+    --bg: #f4f7f9;
+    --card-bg: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --border: #e2e8f0;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: var(--bg);
+    color: var(--text-main);
+    padding: 16px;
+    line-height: 1.6;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  /* الترويسة */
+  .hero-header {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    color: #ffffff;
+    padding: 20px 22px 28px;
+    border-radius: 16px;
+    margin-bottom: 22px;
+    box-shadow: 0 8px 20px rgba(15, 76, 92, 0.16);
+  }
+
+  /* شريط الجهة الرسمية في أعلى اليمين */
+  .top-org-bar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 14px;
+  }
+
+  .org-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 6px 12px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  }
+
+  .moe-logo-img {
+    height: 36px;
+    width: auto;
+    max-width: 84px;
+    object-fit: contain;
+    display: block;
+  }
+
+  .moe-fallback-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    background: var(--primary);
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 0.85rem;
+    flex-shrink: 0;
+  }
+
+  .org-text {
+    font-size: 0.78rem;
+    font-weight: 800;
+    line-height: 1.35;
+    color: var(--primary);
+  }
+
+  .hero-center {
+    text-align: center;
+    padding-top: 2px;
+  }
+
+  .hero-header h1 {
+    font-size: clamp(1.28rem, 3.5vw, 2rem);
+    font-weight: 800;
+    margin-bottom: 8px;
+  }
+
+  .hero-header p {
+    font-size: clamp(0.9rem, 2vw, 1.05rem);
+    font-weight: 500;
+    opacity: 0.95;
+  }
+
+  /* الشريط الإحصائي العلوي المختصر */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+
+  .stat-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--primary);
+    border-radius: 12px;
+    padding: 14px 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    transition: transform 0.2s ease;
+  }
+
+  .stat-card:hover {
+    transform: translateY(-2px);
+  }
+
+  .stat-number {
+    display: block;
+    font-size: clamp(1.35rem, 2.4vw, 1.8rem);
+    font-weight: 800;
+    color: var(--primary);
+    margin-bottom: 2px;
+  }
+
+  .stat-label {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--text-muted);
+  }
+
+  /* عنوان قسم المحاور */
+  .section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .section-title {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--primary);
+    padding-right: 12px;
+    border-right: 4px solid var(--accent);
+  }
+
+  .search-input {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 0.88rem;
+    padding: 8px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background-color: #ffffff;
+    color: var(--text-main);
+    min-width: 230px;
+    outline: none;
+  }
+
+  .search-input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(15, 76, 92, 0.12);
+  }
+
+  /* شبكة المحاور الـ 12 */
+  .axes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+  }
+
+  .axis-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .axis-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(15, 76, 92, 0.12);
+  }
+
+  .axis-img-box {
+    width: 100%;
+    height: 165px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .axis-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+  }
+
+  .axis-card:hover .axis-img-box img {
+    transform: scale(1.03);
+  }
+
+  /* تكبير الأيقونات قليلاً */
+  .axis-icon {
+    font-size: 3.15rem;
+    line-height: 1;
+  }
+
+  .madrasati-badge {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #00877a 0%, #00a896 100%);
+    color: #ffffff;
+    gap: 7px;
+    padding: 12px;
+  }
+
+  .madrasati-badge svg {
+    width: 70px;
+    height: 70px;
+  }
+
+  .madrasati-badge-title {
+    font-size: 1.32rem;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+  }
+
+  .madrasati-badge-sub {
+    font-size: 0.82rem;
+    opacity: 0.92;
+    font-weight: 600;
+  }
+
+  .axis-body {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex-grow: 1;
+  }
+
+  .axis-title {
+    font-size: 1.03rem;
+    font-weight: 800;
+    color: var(--text-main);
+  }
+
+  /* الروابط التشعبية لمجلدات Drive تحت كل عنوان */
+  .drive-links-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: auto;
+  }
+
+  .drive-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    background-color: var(--drive-bg);
+    border: 1px solid var(--drive-border);
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.86rem;
+    padding: 9px 12px;
+    border-radius: 9px;
+    transition: all 0.2s ease;
+  }
+
+  .drive-link:hover {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: #ffffff;
+  }
+
+  .drive-link-text {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .folder-icon {
+    font-size: 1.08rem;
+    line-height: 1;
+  }
+
+  .arrow-icon {
+    font-size: 1.08rem;
+    line-height: 1;
+  }
+
+  /* التوافق مع الجوال والأجهزة اللوحية */
+  @media (max-width: 992px) {
+    .stats-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  @media (max-width: 600px) {
+    body {
+      padding: 10px;
+    }
+    .hero-header {
+      padding: 16px 14px 22px;
+    }
+    .org-text {
+      font-size: 0.72rem;
+    }
+    .stats-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .axes-grid {
+      grid-template-columns: 1fr;
+    }
+    .axis-img-box {
+      height: 155px;
+    }
+    .axis-icon {
+      font-size: 2.95rem;
+    }
+    .search-input {
+      width: 100%;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- الترويسة -->
+  <header class="hero-header">
+    <div class="top-org-bar">
+      <div class="org-badge">
+        <img
+          src="./moe-logo.png"
+          alt="شعار وزارة التعليم"
+          class="moe-logo-img"
+          onload="this.style.display='block'; this.nextElementSibling.style.display='none';"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+        >
+        <span class="moe-fallback-logo" aria-hidden="true">MOE</span>
+        <span class="org-text">إدارة التعليم بمنطقة الرياض - إدارة الإدارة المدرسية</span>
+      </div>
+    </div>
+
+    <div class="hero-center">
+      <h1>شواهد التعليم عن بعد في النطاق السابع - الاسبوع ١٤</h1>
+      <p>توثيق شامل لمنجزات النطاق السابع في فترة التعليم عن بعد</p>
+    </div>
+  </header>
+
+  <!-- الشريط الإحصائي العلوي المختصر -->
+  <section class="stats-grid" aria-label="إحصاءات النطاق السابع">
+    <div class="stat-card">
+      <span class="stat-number">38</span>
+      <span class="stat-label">المدارس الابتدائية</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-number">8</span>
+      <span class="stat-label">مدارس الطفولة المبكرة</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-number">20</span>
+      <span class="stat-label">الروضات الملحقة</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-number">16,998</span>
+      <span class="stat-label">الطلبة</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-number">793</span>
+      <span class="stat-label">الهيئة الإدارية</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-number">1,524</span>
+      <span class="stat-label">الهيئة التعليمية</span>
+    </div>
+  </section>
+
+  <!-- عنوان المحاور + بحث سريع للجوال -->
+  <div class="section-header">
+    <h2 class="section-title">محاور شواهد التعليم عن بعد</h2>
+    <input type="search" id="axisSearch" class="search-input" placeholder="ابحث باسم المحور...">
+  </div>
+
+  <!-- شبكة المحاور الـ 12 -->
+  <section class="axes-grid" id="axesGrid"></section>
+
+</div>
+
+<script>
+  const madrasatiSvgBadge = `
+    <div class="madrasati-badge" aria-label="شعار منصة مدرستي">
+      <svg viewBox="0 0 120 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="14" y="14" width="38" height="42" rx="6" fill="#ffffff"/>
+        <path d="M52 18L72 12V54L52 56V18Z" fill="#d1fae5"/>
+        <rect x="78" y="14" width="7" height="7" rx="1.5" fill="#ffffff"/>
+        <rect x="89" y="14" width="7" height="7" rx="1.5" fill="#a7f3d0"/>
+        <rect x="100" y="14" width="7" height="7" rx="1.5" fill="#ffffff"/>
+        <rect x="78" y="25" width="7" height="7" rx="1.5" fill="#a7f3d0"/>
+        <rect x="89" y="25" width="7" height="7" rx="1.5" fill="#ffffff"/>
+        <rect x="78" y="36" width="7" height="7" rx="1.5" fill="#ffffff"/>
+      </svg>
+      <div class="madrasati-badge-title">منصة مدرستي</div>
+      <div class="madrasati-badge-sub">Madrasati</div>
+    </div>
+  `;
+
+  const axesData = [
+    {
+      id: 1,
+      title: "١. الانضباط التعليمي",
+      icon: "⏱️",
+      imageUrl: "./discipline.jpg",
+      links: [
+        { label: "شواهد الانضباط التعليمي", url: "https://drive.google.com/drive/folders/1uqfFutBs3eRzV2orukzjEivBIqGanBRL?usp=sharing" }
+      ]
+    },
+    {
+      id: 2,
+      title: "٢. التوجيه الطلابي",
+      icon: "🤝",
+      imageUrl: "./guidance.jpg",
+      links: [
+        { label: "شواهد التوجيه الطلابي", url: "https://drive.google.com/drive/folders/1AA16vFfnB0GFiZOo66qQeINWAoX12j1T?usp=sharing" }
+      ]
+    },
+    {
+      id: 3,
+      title: "٣. النشاط الطلابي",
+      icon: "🎨",
+      imageUrl: "./activity.jpg",
+      links: [
+        { label: "شواهد النشاط الطلابي", url: "https://drive.google.com/drive/folders/1h4sjo3CIlhi3HDGbuJ9Zs18VnCwq9jqp?usp=sharing" }
+      ]
+    },
+    {
+      id: 4,
+      title: "٤. تعزيز الهوية الوطنية",
+      icon: "🇸🇦",
+      imageUrl: "./identity.jpg",
+      links: [
+        { label: "شواهد تعزيز الهوية الوطنية", url: "https://drive.google.com/drive/folders/1YOzo-rj9sch9BKNlHoOI9q1lyfGrgeph?usp=sharing" }
+      ]
+    },
+    {
+      id: 5,
+      title: "٥. الأمن السيبراني",
+      icon: "🛡️",
+      imageUrl: "./cyber.jpg",
+      links: [
+        { label: "شواهد الأمن السيبراني", url: "https://drive.google.com/drive/folders/1bw7XUyt2NaJXG88o-UMfjf3FxVJwnko_?usp=sharing" }
+      ]
+    },
+    {
+      id: 6,
+      title: "٦. استمارات الزيارات الصفية",
+      icon: "📋",
+      imageUrl: "./classroom-visits.jpg",
+      links: [
+        { label: "استمارات الزيارات الصفية", url: "https://drive.google.com/drive/folders/1n9FUoRkvrmwrZLWFQPpXTfizHUEqXR9v?usp=sharing" }
+      ]
+    },
+    {
+      id: 7,
+      title: "٧. استمارات متابعة اليوم الدراسي",
+      icon: "🗓️",
+      imageUrl: "./daily-follow.jpg",
+      links: [
+        { label: "استمارات متابعة اليوم الدراسي", url: "https://drive.google.com/drive/folders/1fSXCgo7ActM9mUDAcUPGYtvqUL2w5mWZ?usp=sharing" }
+      ]
+    },
+    {
+      id: 8,
+      title: "٨. استمارات زيارات مشرفات النطاق للمدارس",
+      icon: "🔍",
+      imageUrl: "./supervisors.jpg",
+      links: [
+        { label: "استمارات زيارات مشرفات النطاق للمدارس", url: "https://drive.google.com/drive/folders/1DPJgFFkSQ6BXbM5nW7zKc01bTMKegGgG?usp=sharing" }
+      ]
+    },
+    {
+      id: 9,
+      title: "٩. نواتج التعلم",
+      icon: "🎓",
+      imageUrl: "./outcomes.jpg",
+      links: [
+        { label: "شواهد نواتج التعلم", url: "https://drive.google.com/drive/folders/12vU2UAssauBHqNVnxbNwXXmpm4J6OUPT?usp=sharing" }
+      ]
+    },
+    {
+      id: 10,
+      title: "١٠. الحصص الدراسية",
+      icon: "💻",
+      imageUrl: "./classes.jpg",
+      links: [
+        { label: "شواهد الحصص الدراسية", url: "https://drive.google.com/drive/folders/1-qDTJA0OIajcl6OTe6xRFLx8ny_jOAqB?usp=sharing" }
+      ]
+    },
+    {
+      id: 11,
+      title: "١١. توظيف أدوات منصة مدرستي",
+      icon: "🏫",
+      customBadgeHtml: madrasatiSvgBadge,
+      imageUrl: "./madrasati.jpg",
+      links: [
+        { label: "توظيف أدوات منصة مدرستي", url: "https://drive.google.com/drive/folders/1dMo789trZ5jxT6d5fstSwWRTzCy773OU?usp=sharing" }
+      ]
+    },
+    {
+      id: 12,
+      title: "١٢. الإعلانات والمنشورات",
+      icon: "📢",
+      imageUrl: "./ads.jpg",
+      links: [
+        { label: "شواهد الإعلانات والمنشورات", url: "https://drive.google.com/drive/folders/1EWV8kvBcYoAw9we09RaZlqhVkTO-4f0w?usp=sharing" }
+      ]
+    }
+  ];
+
+  const grid = document.getElementById("axesGrid");
+  const searchInput = document.getElementById("axisSearch");
+
+  function renderAxes(filterText = "") {
+    const query = filterText.trim().toLowerCase();
+    grid.innerHTML = "";
+
+    const filtered = axesData.filter((axis) =>
+      axis.title.toLowerCase().includes(query)
+    );
+
+    filtered.forEach((axis) => {
+      let mediaHtml = "";
+      if (axis.customBadgeHtml && axis.imageUrl) {
+        mediaHtml = `
+          <img
+            src="${axis.imageUrl}"
+            alt="${axis.title}"
+            loading="lazy"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          >
+          <div style="display:none; width:100%; height:100%;">${axis.customBadgeHtml}</div>
+        `;
+      } else if (axis.imageUrl) {
+        mediaHtml = `
+          <img
+            src="${axis.imageUrl}"
+            alt="${axis.title}"
+            loading="lazy"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';"
+          >
+          <span class="axis-icon" style="display:none;">${axis.icon}</span>
+        `;
+      } else {
+        mediaHtml = `<span class="axis-icon">${axis.icon}</span>`;
+      }
+
+      const linksHtml = (axis.links || []).map((item) => `
+        <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="drive-link">
+          <span class="drive-link-text"><span class="folder-icon">📁</span> ${item.label}</span>
+          <span class="arrow-icon">↗</span>
+        </a>
+      `).join("");
+
+      const card = document.createElement("article");
+      card.className = "axis-card";
+      card.innerHTML = `
+        <div class="axis-img-box">${mediaHtml}</div>
+        <div class="axis-body">
+          <div class="axis-title">${axis.title}</div>
+          <div class="drive-links-list">${linksHtml}</div>
+        </div>
+      `;
+
+      grid.appendChild(card);
+    });
+  }
+
+  renderAxes();
+
+  searchInput.addEventListener("input", (e) => {
+    renderAxes(e.target.value);
+  });
+</script>
+
+</body>
+</html>
